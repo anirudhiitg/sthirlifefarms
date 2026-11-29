@@ -2,6 +2,11 @@
  * Site-wide settings. Replace the placeholders below before going live.
  */
 
+// Resolves a path in public/ (e.g. '/assets/LOGO.png') against the site's base URL,
+// so images work both at a sub-path (GitHub Pages) and on a custom domain.
+export const asset = (path) =>
+  path && path.startsWith('/') ? `${import.meta.env.BASE_URL}${path.slice(1)}` : path
+
 // WhatsApp business number: country code + number, digits only (e.g. '919876543210').
 export const WHATSAPP_NUMBER = '910000000000' // PLACEHOLDER
 

@@ -1,4 +1,5 @@
 import React from 'react'
+import { asset } from '../config'
 
 const pillars = [
   {
@@ -9,10 +10,10 @@ const pillars = [
     description:
       'Small-batch staples grown without shortcuts and sent to your kitchen as close to the farm as possible. Nothing polished, bleached or preserved, and always traceable to where it was grown.',
     offerings: [
-      'A2 Gir cow Bilona ghee',
+      'Bilona ghee',
       'Unpolished heritage pulses',
       'Shade-dried moringa & amla powders',
-      'Fresh urban microgreens',
+      'Microgreens (select locations)',
     ],
     rhythm: 'Every Day',
     image: '/assets/pillars/food.webp',
@@ -88,7 +89,7 @@ export default function Verticals() {
                 ></div>
                 <div className="relative overflow-hidden rounded-3xl shadow-xl shadow-forest/15 aspect-[4/3] group">
                   <img
-                    src={p.image}
+                    src={asset(p.image)}
                     alt={p.alt}
                     loading="lazy"
                     className="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-700"

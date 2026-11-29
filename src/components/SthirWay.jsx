@@ -1,4 +1,5 @@
 import React from 'react'
+import { asset } from '../config'
 
 const iconProps = {
   viewBox: '0 0 24 24',
@@ -133,7 +134,7 @@ export default function SthirWay() {
 
         <figure className="mt-14 sm:mt-16 bg-forest text-kraft-light rounded-3xl px-8 py-10 sm:px-14 sm:py-12 flex flex-col sm:flex-row items-center gap-6 sm:gap-10 shadow-xl shadow-forest/20">
           <img
-            src="/assets/LOGO.png"
+            src={asset('/assets/LOGO.png')}
             alt=""
             className="w-20 h-20 sm:w-24 sm:h-24 rounded-full object-cover shrink-0 ring-4 ring-kraft-light/10"
           />

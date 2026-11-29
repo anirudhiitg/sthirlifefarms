@@ -1,4 +1,5 @@
 import React, { useState, useEffect } from 'react'
+import { asset } from '../config'
 
 export default function Navbar() {
   const [isScrolled, setIsScrolled] = useState(false)
@@ -28,7 +29,7 @@ export default function Navbar() {
       <div className="max-w-7xl mx-auto px-6 sm:px-8 flex items-center justify-between">
         <a href="#" className="flex items-center gap-3 group">
           <img
-            src="/assets/LOGO.png"
+            src={asset('/assets/LOGO.png')}
             alt="Sthir Life Logo"
             className="w-10 h-10 object-contain rounded-full transition-transform duration-500 group-hover:scale-105 drop-shadow-sm"
           />

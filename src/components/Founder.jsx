@@ -1,4 +1,5 @@
 import React from 'react'
+import { asset } from '../config'
 
 /*
  * About the founders: a father and son building Sthir Life together.
@@ -39,7 +40,7 @@ function Portrait({ founder }) {
   return (
     <div className="relative aspect-[4/5] rounded-3xl overflow-hidden shadow-xl shadow-forest/15">
       {founder.photo ? (
-        <img src={founder.photo} alt={founder.name} className="w-full h-full object-cover" />
+        <img src={asset(founder.photo)} alt={founder.name} className="w-full h-full object-cover" />
       ) : (
         <div className="absolute inset-0 flex flex-col items-center justify-center text-center p-6 bg-kraft-dark/50 border-2 border-dashed border-forest/20 rounded-3xl">
           <svg
@@ -121,7 +122,7 @@ export default function Founder() {
           <div className="relative aspect-[4/3] sm:aspect-[16/9] rounded-3xl overflow-hidden shadow-xl shadow-forest/15">
             {togetherPhoto ? (
               <img
-                src={togetherPhoto}
+                src={asset(togetherPhoto)}
                 alt={`${founders[0].name} and ${founders[1].name} together on the farm`}
                 loading="lazy"
                 className="w-full h-full object-cover"
