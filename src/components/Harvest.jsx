@@ -1,4 +1,5 @@
 import React from 'react'
+import { asset } from '../config'
 
 const harvest = [
   {
@@ -59,7 +60,7 @@ export default function Harvest() {
             >
               <div className={`relative aspect-[4/3] overflow-hidden ${item.imageFit === 'contain' ? 'bg-kraft-dark/60 flex items-center justify-center p-8 sm:p-12' : ''}`}>
                 <img
-                  src={item.image}
+                  src={asset(item.image)}
                   alt={item.alt}
                   loading="lazy"
                   className={

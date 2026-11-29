@@ -1,4 +1,5 @@
 import React, { useState, useEffect } from 'react'
+import { asset } from '../config'
 
 /*
  * Farm gallery.
@@ -135,7 +136,7 @@ export default function Gallery() {
                   aria-label={`View ${item.title}`}
                 >
                   <img
-                    src={item.image}
+                    src={asset(item.image)}
                     alt={item.title}
                     loading="lazy"
                     className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"
@@ -177,7 +178,7 @@ export default function Gallery() {
                 ✕
               </button>
               <img
-                src={activeItem.image}
+                src={asset(activeItem.image)}
                 alt={activeItem.title}
                 className="w-full h-auto max-h-[75vh] object-contain rounded-2xl"
               />

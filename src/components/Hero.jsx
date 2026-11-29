@@ -1,4 +1,5 @@
 import React from 'react'
+import { asset } from '../config'
 
 export default function Hero() {
   return (
@@ -24,7 +25,7 @@ export default function Hero() {
       <div className="relative z-10 max-w-7xl w-full mx-auto px-6 sm:px-8 grid lg:grid-cols-[1.15fr_1fr] items-center gap-12 lg:gap-16">
         <div className="order-2 lg:order-1 text-center lg:text-left">
           <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-kraft/90 backdrop-blur-md border border-forest/15 mb-8 shadow-sm">
-            <img src="/assets/LOGO.png" alt="Logo Seal" className="w-6 h-6 object-contain rounded-full" />
+            <img src={asset('/assets/LOGO.png')} alt="Logo Seal" className="w-6 h-6 object-contain rounded-full" />
             <span className="text-[11px] uppercase tracking-widest text-forest font-semibold">
               Member-Only Slow Living Ecosystem
             </span>
@@ -60,7 +61,7 @@ export default function Hero() {
           <div className="relative w-44 sm:w-64 lg:w-full lg:max-w-md">
             <div className="absolute -inset-4 rounded-[2.5rem] bg-terracotta/10 rotate-3" aria-hidden="true"></div>
             <img
-              src="/assets/LOGO.png"
+              src={asset('/assets/LOGO.png')}
               alt="Sthir Life emblem: a young plant rising from rolling fields"
               className="relative w-full aspect-square object-cover rounded-[2rem] shadow-2xl shadow-forest/25"
             />
